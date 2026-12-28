@@ -1,0 +1,15 @@
+{
+  "files": 48,
+  "shape": [
+    144,
+    64,
+    64,
+    3
+  ],
+  "readers": 3,
+  "workers": 2,
+  "sequential_s": 0.098247,
+  "parallel_s": 0.284006,
+  "speedup": 0.3459,
+  "equal": true
+}
